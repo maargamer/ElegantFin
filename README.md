@@ -103,7 +103,7 @@ https://github.com/user-attachments/assets/bb7f3174-b703-4c98-a23c-e6bb4abba390
 
 <b>Paste the following in Custom CSS code box:</b>
 
-    @import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
+    @import url("https://cdn.jsdelivr.net/gh/maargamer/ElegantFin@refs/heads/ElegantFin-for-KefinTweaks/Theme/ElegantFin-theme-KefinTweaks%20-v1.css");
 
 <details>
   <summary><i>Detailed steps for server-side implementation</i></summary>
